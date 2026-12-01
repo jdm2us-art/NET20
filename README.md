@@ -211,3 +211,10 @@ router bgp 65004 \
  network 192.168.4.0 mask 255.255.255.0 \
  network 4.4.4.4 mask 255.255.255.255 \
  maximum-paths 4
+
+# Команды для проверки конфигурации
+
+show ip bgp \
+show ip route bgp
+
+# ECMP настроен командой maximum-paths 4
